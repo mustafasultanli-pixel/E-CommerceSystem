@@ -8,8 +8,19 @@ class User:
         self.role = role
         self.createdAt = createdAt
 
+    def getFullname(self):
+        return f"{self.name} {self.surname}".strip()
 
-    # def getFullname(self):
+    def changePassword(self, newPassword):
+        if not newPassword or len(newPassword) < 6:
+            raise ValueError("Password must be at least 6 characters long.")
+        self.password = newPassword
 
-    # def changePassword(self, newPassword):
-    # def getProfile(self):
+    def getProfile(self):
+        return {
+            "id": self.id,
+            "fullName": self.getFullname(),
+            "email": self.email,
+            "role": self.role,
+            "createdAt": self.createdAt,
+        }
