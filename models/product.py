@@ -3,25 +3,29 @@ class Product:
         self.id = id
         self.name = name
         self.description = description
-        self.setPrice(price)
-        self.setStock(stock)
+        self.price = price
+        self.stock = stock
         self.categoryid = categoryid
         self.createdAt = createdAt
         self.updatedAt = updatedAt
         self.isActive = isActive
 
-    def getPrice(self):
+    @property
+    def price(self):
         return self.__price
 
-    def setPrice(self, price):
+    @price.setter
+    def price(self, price):
         if price <= 0:
             raise ValueError("Price must be greater than 0.")
         self.__price = price
 
-    def getStock(self):
+    @property
+    def stock(self):
         return self.__stock
 
-    def setStock(self, stock):
+    @stock.setter
+    def stock(self, stock):
         if stock < 0:
             raise ValueError("Stock cannot be negative.")
         self.__stock = stock
@@ -31,8 +35,8 @@ class Product:
             "id": self.id,
             "name": self.name,
             "description": self.description,
-            "price": self.__price,
-            "stock": self.__stock,
+            "price": self.price,
+            "stock": self.stock,
             "categoryid": self.categoryid,
             "createdAt": self.createdAt,
             "updatedAt": self.updatedAt,
