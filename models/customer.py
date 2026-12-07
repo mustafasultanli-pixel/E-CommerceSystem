@@ -3,8 +3,8 @@ from models.cart import Cart
 
 
 class Customer(User):
-    def __init__(self, id, name, surname, email, password, role, createdAt):
-        super().__init__(id, name, surname, email, password, role, createdAt)
+    def __init__(self, id, name, surname, email, password, role, createdAt, isBlocked=False):
+        super().__init__(id, name, surname, email, password, role, createdAt, isBlocked)
         self.cart = Cart(self.id)
 
     def getDashboard(self):

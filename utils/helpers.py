@@ -3,8 +3,8 @@ from datetime import datetime
 
 
 def generateId():
-    return str(uuid.uuid4())
+    return uuid.uuid4().hex[:8]
 
 
 def getDate():
-    return datetime.now().strftime("%Y-%m-%d")
+    return datetime.now().isoformat()

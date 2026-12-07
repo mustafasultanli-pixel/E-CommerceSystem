@@ -1,13 +1,20 @@
+from utils.helpers import generateId, getDate
+from utils.validators import validateProductName, validateDescription, validatePrice, validateStock
+
+
 class Product:
     def __init__(self, id, name, description, price, stock, categoryid, createdAt, updatedAt, isActive=True):
-        self.id = id
+        validateProductName(name)
+        validateDescription(description)
+
+        self.id = id or generateId()
         self.name = name
         self.description = description
         self.price = price
         self.stock = stock
         self.categoryid = categoryid
-        self.createdAt = createdAt
-        self.updatedAt = updatedAt
+        self.createdAt = createdAt or getDate()
+        self.updatedAt = updatedAt or self.createdAt
         self.isActive = isActive
 
     @property
@@ -16,8 +23,7 @@ class Product:
 
     @price.setter
     def price(self, price):
-        if price <= 0:
-            raise ValueError("Price must be greater than 0.")
+        validatePrice(price)
         self.__price = price
 
     @property
@@ -26,8 +32,7 @@ class Product:
 
     @stock.setter
     def stock(self, stock):
-        if stock < 0:
-            raise ValueError("Stock cannot be negative.")
+        validateStock(stock)
         self.__stock = stock
 
     def toDict(self):
@@ -42,3 +47,17 @@ class Product:
             "updatedAt": self.updatedAt,
             "isActive": self.isActive
         }
+
+    @classmethod
+    def fromDict(cls, data):
+        return cls(
+            data["id"],
+            data["name"],
+            data["description"],
+            data["price"],
+            data["stock"],
+            data["categoryid"],
+            data["createdAt"],
+            data["updatedAt"],
+            data["isActive"]
+        )

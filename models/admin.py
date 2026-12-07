@@ -2,8 +2,8 @@ from models.user import User
 
 
 class Admin(User):
-    def __init__(self, id, name, surname, email, password, role, createdAt):
-        super().__init__(id, name, surname, email, password, role, createdAt)
+    def __init__(self, id, name, surname, email, password, role, createdAt, isBlocked=False):
+        super().__init__(id, name, surname, email, password, role, createdAt, isBlocked)
 
     def getDashboard(self):
         return "Admin Dashboard"

@@ -1,13 +1,18 @@
+from utils.helpers import generateId, getDate
+from utils.validators import validatePassword
+from exceptions.customExceptions import InvalidCredentialsError
+
+
 class User:
-    def __init__(self, id, name, surname, email, password, role, createdAt):
-        self.id = id
+    def __init__(self, id, name, surname, email, password, role, createdAt, isBlocked=False):
+        self.id = id or generateId()
         self.name = name
         self.surname = surname
         self.email = email
         self.__password = password
         self.role = role
-        self.createdAt = createdAt
-        self.isBlocked = False
+        self.createdAt = createdAt or getDate()
+        self.isBlocked = isBlocked
 
     def getFullname(self):
         return f"{self.name} {self.surname}".strip()
@@ -15,10 +20,11 @@ class User:
     def checkPassword(self, password):
         return self.__password == password
 
-    def changePassword(self, newPassword):
-        if not newPassword or len(newPassword) < 8:
-            raise ValueError("Password must be at least 8 characters long.")
+    def changePassword(self, oldPassword, newPassword):
+        if not self.checkPassword(oldPassword):
+            raise InvalidCredentialsError("Incorrect old password.")
 
+        validatePassword(newPassword)
         self.__password = newPassword
 
     def getProfile(self):
@@ -44,3 +50,16 @@ class User:
             "createdAt": self.createdAt,
             "isBlocked": self.isBlocked
         }
+
+    @classmethod
+    def fromDict(cls, data):
+        return cls(
+            data["id"],
+            data["name"],
+            data["surname"],
+            data["email"],
+            data["password"],
+            data["role"],
+            data["createdAt"],
+            data["isBlocked"]
+        )

@@ -1,5 +1,11 @@
+from utils.validators import validatePrice, validateQuantity
+
+
 class OrderItem:
     def __init__(self, productid, productName, unitPrice, quantity):
+        validatePrice(unitPrice)
+        validateQuantity(quantity)
+
         self.productid = productid
         self.productName = productName
         self.unitPrice = unitPrice
@@ -17,3 +23,12 @@ class OrderItem:
             "quantity": self.quantity,
             "subtotal": self.subtotal
         }
+
+    @classmethod
+    def fromDict(cls, data):
+        return cls(
+            data["productid"],
+            data["productName"],
+            data["unitPrice"],
+            data["quantity"]
+        )

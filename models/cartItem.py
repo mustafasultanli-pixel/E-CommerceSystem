@@ -1,3 +1,6 @@
+from utils.validators import validateQuantity, validateStockAvailability
+
+
 class CartItem:
     def __init__(self, product, quantity):
         self.product = product
@@ -9,12 +12,8 @@ class CartItem:
 
     @quantity.setter
     def quantity(self, quantity):
-        if quantity <= 0:
-            raise ValueError("Quantity must be greater than 0.")
-
-        if quantity > self.product.stock:
-            raise ValueError("Not enough stock.")
-
+        validateQuantity(quantity)
+        validateStockAvailability(quantity, self.product.stock)
         self.__quantity = quantity
 
     def getSubtotal(self):
@@ -25,3 +24,10 @@ class CartItem:
             "productid": self.product.id,
             "quantity": self.quantity
         }
+
+    @classmethod
+    def fromDict(cls, data, product):
+        return cls(
+            product,
+            data["quantity"]
+        )
