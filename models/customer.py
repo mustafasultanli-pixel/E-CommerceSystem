@@ -10,20 +10,20 @@ class Customer(User):
     def getDashboard(self):
         return "Customer Dashboard"
 
-    def viewProducts(self):
-        pass
+    def viewProducts(self, productService):
+        return productService.getAllProducts(self)
 
-    def searchProducts(self):
-        pass
+    def searchProducts(self, productService, search):
+        return productService.searchProducts(self, search)
 
-    def addToCart(self, product, quantity):
-        self.cart.addItem(product, quantity)
+    def addToCart(self, cartService, productid, quantity):
+        return cartService.addToCart(self, productid, quantity)
 
-    def removeFromCart(self, productid):
-        self.cart.removeItem(productid)
+    def removeFromCart(self, cartService, productid):
+        return cartService.removeFromCart(self, productid)
 
-    def checkout(self):
-        pass
+    def checkout(self, orderService, shippingAddress):
+        return orderService.checkout(self, shippingAddress)
 
-    def viewOrders(self):
-        pass
+    def viewOrders(self, orderService):
+        return orderService.getAllOrders(self)
