@@ -13,16 +13,6 @@ def main():
         except EcommerceError as e:
             print(e)
 
-    print("1. Console Application")
-    print("2. Web Application")
-
-    choice = input("Choose: ")
-
-    if choice == "2":
-        from ui.webUI import WebUI
-        WebUI().launch()
-        return
-
     while True:
         user = authMenu()
 
