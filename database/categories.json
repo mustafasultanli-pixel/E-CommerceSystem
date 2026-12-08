@@ -1,0 +1,32 @@
+[
+    {
+        "id": "dca20e49",
+        "name": "Electronics",
+        "description": "Electronic devices",
+        "isActive": true
+    },
+    {
+        "id": "e27cfac7",
+        "name": "Clothing",
+        "description": "Clothes and shoes",
+        "isActive": true
+    },
+    {
+        "id": "6288f8b4",
+        "name": "Books",
+        "description": "Different types of books",
+        "isActive": true
+    },
+    {
+        "id": "0a725c8d",
+        "name": "Home & Kitchen",
+        "description": "Products for home",
+        "isActive": true
+    },
+    {
+        "id": "61e05adb",
+        "name": "Accessories",
+        "description": "Personal accessories",
+        "isActive": true
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "id": "4e05efff",
+        "name": "System",
+        "surname": "Admin",
+        "email": "admin@example.com",
+        "password": "Admin123",
+        "role": "admin",
+        "createdAt": "2026-12-08T14:20:18.939328",
+        "isBlocked": false
+    },
+    {
+        "id": "12b7d0df",
+        "name": "Test",
+        "surname": "Customer",
+        "email": "customer@example.com",
+        "password": "Customer123",
+        "role": "customer",
+        "createdAt": "2026-12-08T14:25:41.801051",
+        "isBlocked": false
+    }
+]

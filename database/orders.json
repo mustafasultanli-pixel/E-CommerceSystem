@@ -1,0 +1,19 @@
+[
+    {
+        "id": "d23cbac2",
+        "customerid": "12b7d0df",
+        "items": [
+            {
+                "productid": "1a1cf41a",
+                "productName": "Blender",
+                "unitPrice": 90,
+                "quantity": 2,
+                "subtotal": 180
+            }
+        ],
+        "totalPrice": 180,
+        "orderDate": "2026-12-08T14:30:52.547392",
+        "shippingAddress": "Test Street 15, Baku",
+        "status": "Pending"
+    }
+]

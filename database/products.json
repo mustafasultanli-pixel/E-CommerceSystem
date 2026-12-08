@@ -1,0 +1,167 @@
+[
+    {
+        "id": "200cf620",
+        "name": "Laptop",
+        "description": "Gaming laptop",
+        "price": 1500,
+        "stock": 10,
+        "categoryid": "dca20e49",
+        "createdAt": "2026-12-08T14:20:18.948330",
+        "updatedAt": "2026-12-08T14:20:18.948330",
+        "isActive": true
+    },
+    {
+        "id": "ad16bca4",
+        "name": "Mouse",
+        "description": "Wireless mouse",
+        "price": 30,
+        "stock": 25,
+        "categoryid": "dca20e49",
+        "createdAt": "2026-12-08T14:20:18.949160",
+        "updatedAt": "2026-12-08T14:20:18.949160",
+        "isActive": true
+    },
+    {
+        "id": "a5e8aeeb",
+        "name": "Keyboard",
+        "description": "Mechanical keyboard",
+        "price": 80,
+        "stock": 15,
+        "categoryid": "dca20e49",
+        "createdAt": "2026-12-08T14:20:18.950205",
+        "updatedAt": "2026-12-08T14:20:18.950205",
+        "isActive": true
+    },
+    {
+        "id": "f5a3c84b",
+        "name": "T-Shirt",
+        "description": "Cotton shirt",
+        "price": 25,
+        "stock": 30,
+        "categoryid": "e27cfac7",
+        "createdAt": "2026-12-08T14:20:18.951439",
+        "updatedAt": "2026-12-08T14:20:18.951439",
+        "isActive": true
+    },
+    {
+        "id": "90d2499b",
+        "name": "Jeans",
+        "description": "Blue jeans",
+        "price": 60,
+        "stock": 20,
+        "categoryid": "e27cfac7",
+        "createdAt": "2026-12-08T14:20:18.952383",
+        "updatedAt": "2026-12-08T14:20:18.952383",
+        "isActive": true
+    },
+    {
+        "id": "02858dbf",
+        "name": "Jacket",
+        "description": "Winter jacket",
+        "price": 120,
+        "stock": 10,
+        "categoryid": "e27cfac7",
+        "createdAt": "2026-12-08T14:20:18.953197",
+        "updatedAt": "2026-12-08T14:20:18.953197",
+        "isActive": true
+    },
+    {
+        "id": "b406358b",
+        "name": "Python Basics",
+        "description": "Programming book",
+        "price": 35,
+        "stock": 20,
+        "categoryid": "6288f8b4",
+        "createdAt": "2026-12-08T14:20:18.954021",
+        "updatedAt": "2026-12-08T14:20:18.954021",
+        "isActive": true
+    },
+    {
+        "id": "ca04ef01",
+        "name": "History Book",
+        "description": "World history",
+        "price": 25,
+        "stock": 15,
+        "categoryid": "6288f8b4",
+        "createdAt": "2026-12-08T14:20:18.954908",
+        "updatedAt": "2026-12-08T14:20:18.954908",
+        "isActive": true
+    },
+    {
+        "id": "06eab59d",
+        "name": "Math Book",
+        "description": "Mathematics textbook",
+        "price": 40,
+        "stock": 12,
+        "categoryid": "6288f8b4",
+        "createdAt": "2026-12-08T14:20:18.955814",
+        "updatedAt": "2026-12-08T14:20:18.955814",
+        "isActive": true
+    },
+    {
+        "id": "09b087cb",
+        "name": "Kettle",
+        "description": "Electric kettle",
+        "price": 45,
+        "stock": 15,
+        "categoryid": "0a725c8d",
+        "createdAt": "2026-12-08T14:20:18.956629",
+        "updatedAt": "2026-12-08T14:20:18.956629",
+        "isActive": true
+    },
+    {
+        "id": "1a1cf41a",
+        "name": "Blender",
+        "description": "Kitchen blender",
+        "price": 90,
+        "stock": 6,
+        "categoryid": "0a725c8d",
+        "createdAt": "2026-12-08T14:20:18.957405",
+        "updatedAt": "2026-12-08T14:30:52.547568",
+        "isActive": true
+    },
+    {
+        "id": "5dea93c1",
+        "name": "Lamp",
+        "description": "Desk lamp",
+        "price": 35,
+        "stock": 20,
+        "categoryid": "0a725c8d",
+        "createdAt": "2026-12-08T14:20:18.958140",
+        "updatedAt": "2026-12-08T14:20:18.958140",
+        "isActive": true
+    },
+    {
+        "id": "2552d64a",
+        "name": "Watch",
+        "description": "Classic watch",
+        "price": 100,
+        "stock": 10,
+        "categoryid": "61e05adb",
+        "createdAt": "2026-12-08T14:20:18.959026",
+        "updatedAt": "2026-12-08T14:20:18.959026",
+        "isActive": true
+    },
+    {
+        "id": "e5a23aa5",
+        "name": "Backpack",
+        "description": "Black backpack",
+        "price": 50,
+        "stock": 25,
+        "categoryid": "61e05adb",
+        "createdAt": "2026-12-08T14:20:18.960468",
+        "updatedAt": "2026-12-08T14:20:18.960468",
+        "isActive": true
+    },
+    {
+        "id": "e797f414",
+        "name": "Wallet",
+        "description": "Leather wallet",
+        "price": 20,
+        "stock": 30,
+        "categoryid": "61e05adb",
+        "createdAt": "2026-12-08T14:20:18.961960",
+        "updatedAt": "2026-12-08T14:20:18.961960",
+        "isActive": true
+    }
+]
